@@ -1,0 +1,13 @@
+{"version":3,"term":{"cols":86,"rows":18},"timestamp":1797491243,"command":"sh bin/demo.sh","env":{"SHELL":"/bin/zsh"}}
+[0.016, "o", "$ go mod download\r\n"]
+[2.055, "o", "$ make build\r\n"]
+[1.053, "o", "go build -o bin/hexlet-path-size ./cmd/hexlet-path-size\r\n"]
+[1.274, "o", "$ ./bin/hexlet-path-size testdata\r\n"]
+[1.086, "o", "6B\ttestdata\r\n"]
+[1.013, "o", "$ ./bin/hexlet-path-size -a testdata\r\n"]
+[1.029, "o", "7B\ttestdata\r\n"]
+[1.009, "o", "$ ./bin/hexlet-path-size -a -r testdata\r\n"]
+[1.023, "o", "9B\ttestdata\r\n"]
+[1.013, "o", "$ ./bin/hexlet-path-size -H ./bin/hexlet-path-size\r\n"]
+[1.026, "o", "5.2MB\t./bin/hexlet-path-size\r\n"]
+[1.011, "x", "0"]
