@@ -23,7 +23,7 @@ func TestGetPathSize(t *testing.T) {
 
 func TestHumanSize(t *testing.T) {
 	for n, want := range map[int64]string{0: "0B", 123: "123B", 1024: "1.0KB", 1234567: "1.2MB", 1 << 60: "1.0EB"} {
-		if got := HumanSize(n); got != want {
+		if got := humanSize(n); got != want {
 			t.Errorf("%d: got %s, want %s", n, got, want)
 		}
 	}

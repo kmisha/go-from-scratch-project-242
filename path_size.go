@@ -58,7 +58,7 @@ func directorySize(path string, opts options) (int64, error) {
 	return total, nil
 }
 
-func HumanSize(n int64) string {
+func humanSize(n int64) string {
 	if n < 1024 {
 		return fmt.Sprintf("%dB", n)
 	}
@@ -79,7 +79,7 @@ func GetPathSize(path string, recursive, human, all bool) (string, error) {
 		return "", err
 	}
 	if human {
-		return HumanSize(n), nil
+		return humanSize(n), nil
 	}
 	return fmt.Sprintf("%dB", n), nil
 }
